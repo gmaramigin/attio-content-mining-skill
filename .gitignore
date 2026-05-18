@@ -1,0 +1,5 @@
+.DS_Store
+customers/
+*.swp
+.idea/
+.vscode/
